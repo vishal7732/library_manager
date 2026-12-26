@@ -1,0 +1,24 @@
+--- 1. Borrowing ---
+Alice borrowed: Book: Python 101 by A. Rao (ID 1)
+Could not borrow: 'Python 101' is not available (already borrowed)
+
+--- 2. More errors ---
+Bob borrowed: Magazine: Tech Today, issue 45 (ID 2)
+Could not borrow: Bob has reached the borrow limit of 1 item(s)
+Could not return: Alice has not borrowed 'Intro to Algorithms'
+Alice returned 'Python 101', late fee: Rs 6
+Alice now has: []
+Bob now has: ['Tech Today']
+
+--- 3. Polymorphism ---
+Book: Python 101 by A. Rao (ID 1) -> late fee for 3 days: Rs 6
+Magazine: Tech Today, issue 45 (ID 2) -> late fee for 3 days: Rs 3
+DVD: Intro to Algorithms, 120 min (ID 3) -> late fee for 3 days: Rs 15
+
+--- 4. Class attribute ---
+Total items created: 3
+
+--- 5. Encapsulation ---
+AttributeError: 'Book' object has no attribute '__available'
+Via is_available(): True
+TypeError: Can't instantiate abstract class LibraryItem without an implementation for abstract method 'late_fee'
